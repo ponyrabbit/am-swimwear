@@ -1,0 +1,4 @@
+[     687ms] TypeError: Cannot read properties of null (reading 'addEventListener')
+    at http://localhost:8080/assets/js/main.js:14:11
+[   21881ms] TypeError: Cannot read properties of null (reading 'addEventListener')
+    at http://localhost:8080/assets/js/main.js:14:11

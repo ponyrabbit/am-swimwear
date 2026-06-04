@@ -1,0 +1,107 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "AM" [ref=e4] [cursor=pointer]:
+        - /url: "#home"
+      - navigation [ref=e5]:
+        - link "首页" [ref=e6] [cursor=pointer]:
+          - /url: "#home"
+        - link "产品展示" [ref=e7] [cursor=pointer]:
+          - /url: "#products"
+        - link "关于我们" [ref=e8] [cursor=pointer]:
+          - /url: "#about"
+        - link "联系我们" [ref=e9] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=e11]:
+        - link "中文" [ref=e12] [cursor=pointer]:
+          - /url: "?lang=zh"
+        - link "EN" [ref=e13] [cursor=pointer]:
+          - /url: "?lang=en"
+        - link "BM" [ref=e14] [cursor=pointer]:
+          - /url: "?lang=my"
+  - generic [ref=e16]:
+    - heading "AM" [level=1] [ref=e17]
+    - paragraph [ref=e18]: 重新定义泳装美学
+  - generic [ref=e20]:
+    - heading "产品展示" [level=2] [ref=e21]
+    - generic [ref=e22]:
+      - heading "Burkini" [level=3] [ref=e23]
+      - paragraph [ref=e25]: 暂无产品
+    - generic [ref=e26]:
+      - heading "比基尼" [level=3] [ref=e27]
+      - paragraph [ref=e29]: 暂无产品
+    - generic [ref=e30]:
+      - heading "连体泳衣" [level=3] [ref=e31]
+      - paragraph [ref=e33]: 暂无产品
+    - generic [ref=e34]:
+      - heading "运动泳装" [level=3] [ref=e35]
+      - paragraph [ref=e37]: 暂无产品
+    - generic [ref=e38]:
+      - heading "沙滩裙/罩衫" [level=3] [ref=e39]
+      - paragraph [ref=e41]: 暂无产品
+    - generic [ref=e42]:
+      - heading "男士泳裤" [level=3] [ref=e43]
+      - paragraph [ref=e45]: 暂无产品
+  - generic [ref=e49]:
+    - heading "关于 AM" [level=2] [ref=e50]
+    - paragraph [ref=e51]: AM 是一个专注于高品质泳装的品牌。我们致力于将时尚设计与舒适面料相结合，为每一位顾客打造完美的泳装体验。
+  - generic [ref=e53]:
+    - heading "联系我们" [level=2] [ref=e54]
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]: ✉️
+        - generic [ref=e58]:
+          - strong [ref=e59]: 邮箱
+          - link "hello@amswim.com" [ref=e60] [cursor=pointer]:
+            - /url: mailto:hello@amswim.com
+      - generic [ref=e61]:
+        - generic [ref=e62]: 📞
+        - generic [ref=e63]:
+          - strong [ref=e64]: 电话
+          - text: +86 400-888-8888
+      - generic [ref=e65]:
+        - generic [ref=e66]: 💬
+        - generic [ref=e67]:
+          - strong [ref=e68]: 微信
+          - text: AM_Swimwear
+      - generic [ref=e69]:
+        - generic [ref=e70]: 📷
+        - generic [ref=e71]:
+          - strong [ref=e72]: Instagram
+          - link "https://instagram.com/amswimwear" [ref=e73] [cursor=pointer]:
+            - /url: https://instagram.com/amswimwear
+      - generic [ref=e74]:
+        - generic [ref=e75]: 🎵
+        - generic [ref=e76]:
+          - strong [ref=e77]: TikTok
+          - link "https://tiktok.com/@amswimwear" [ref=e78] [cursor=pointer]:
+            - /url: https://tiktok.com/@amswimwear
+      - generic [ref=e79]:
+        - generic [ref=e80]: 📍
+        - generic [ref=e81]:
+          - strong [ref=e82]: 地址
+          - text: 中国广东省广州市
+  - contentinfo [ref=e83]:
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - heading "AM" [level=3] [ref=e87]
+          - paragraph [ref=e88]: 重新定义泳装美学
+        - generic [ref=e89]:
+          - heading "AM" [level=4] [ref=e90]
+          - link "首页" [ref=e91] [cursor=pointer]:
+            - /url: "#home"
+          - link "产品展示" [ref=e92] [cursor=pointer]:
+            - /url: "#products"
+          - link "关于我们" [ref=e93] [cursor=pointer]:
+            - /url: "#about"
+          - link "联系我们" [ref=e94] [cursor=pointer]:
+            - /url: "#contact"
+        - generic [ref=e95]:
+          - heading "关注我们" [level=4] [ref=e96]
+          - generic [ref=e97]:
+            - link "Instagram" [ref=e98] [cursor=pointer]:
+              - /url: https://instagram.com/amswimwear
+            - link "TikTok" [ref=e99] [cursor=pointer]:
+              - /url: https://tiktok.com/@amswimwear
+      - paragraph [ref=e101]: © 2026 AM Swimwear. 保留所有权利。

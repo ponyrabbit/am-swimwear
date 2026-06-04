@@ -1,0 +1,43 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]: AM 后台管理
+    - navigation [ref=e5]:
+      - link "📋 控制台" [ref=e6] [cursor=pointer]:
+        - /url: /admin/dashboard
+      - link "📦 产品管理" [ref=e7] [cursor=pointer]:
+        - /url: /admin/products
+      - link "📂 分类管理" [ref=e8] [cursor=pointer]:
+        - /url: /admin/categories
+      - link "🖼️ 横幅管理" [ref=e9] [cursor=pointer]:
+        - /url: /admin/banners
+      - link "⚙️ 网站设置" [ref=e10] [cursor=pointer]:
+        - /url: /admin/settings
+      - link "🔗 查看网站" [ref=e11] [cursor=pointer]:
+        - /url: /
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - heading "控制台" [level=2] [ref=e14]
+      - link "退出登录" [ref=e15] [cursor=pointer]:
+        - /url: /admin/logout
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - heading "欢迎使用 AM 网站管理系统" [level=3] [ref=e18]
+        - paragraph [ref=e19]: 通过左侧菜单管理产品、分类、横幅和网站设置。
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: "0"
+          - generic [ref=e23]: 产品数量
+        - generic [ref=e24]:
+          - generic [ref=e25]: "6"
+          - generic [ref=e26]: 产品分类
+        - generic [ref=e27]:
+          - generic [ref=e28]: "0"
+          - generic [ref=e29]: 横幅图片
+      - generic [ref=e30]:
+        - heading "快速操作" [level=3] [ref=e31]
+        - link "+ 添加新产品" [ref=e32] [cursor=pointer]:
+          - /url: /admin/products?action=new
+        - link "+ 添加横幅" [ref=e33] [cursor=pointer]:
+          - /url: /admin/banners?action=new
+        - link "⚙ 网站设置" [ref=e34] [cursor=pointer]:
+          - /url: /admin/settings

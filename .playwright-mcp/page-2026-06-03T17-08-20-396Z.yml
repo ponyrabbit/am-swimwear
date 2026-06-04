@@ -1,0 +1,1156 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=e7]: 🎉 Happy 5th Anniversary! Enjoy BOGO 45% OFF Sitewide!
+  - generic [ref=e9]:
+    - generic [ref=e11]:
+      - link "BERLOOK" [ref=e15] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e17]:
+        - link "Account" [ref=e18] [cursor=pointer]:
+          - /url: https://www.berlook.com/customer_authentication/redirect?locale=en&region_country=HK
+        - link "Search" [ref=e19] [cursor=pointer]:
+          - /url: /search
+          - generic [ref=e20]: Search
+          - img [ref=e22]
+        - link "Cart" [ref=e25] [cursor=pointer]:
+          - /url: /cart
+          - generic [ref=e26]: Cart
+          - img [ref=e28]
+    - navigation "Primary navigation" [ref=e32]:
+      - list [ref=e34]:
+        - listitem [ref=e35]:
+          - link "New In" [ref=e36] [cursor=pointer]:
+            - /url: /collections/new-in
+        - listitem [ref=e37]:
+          - link "Shop All" [ref=e38] [cursor=pointer]:
+            - /url: /collections/shop-all
+        - listitem [ref=e39]:
+          - link "Swimwear" [ref=e40] [cursor=pointer]:
+            - /url: /collections/swimwear
+        - listitem [ref=e41]:
+          - link "Beachwear" [ref=e42] [cursor=pointer]:
+            - /url: /collections/all-beachwear
+        - listitem [ref=e43]:
+          - link "Plus Size Swimwear" [ref=e44] [cursor=pointer]:
+            - /url: /collections/plus-size-swimwear
+        - listitem [ref=e45]:
+          - link "Activewear" [ref=e46] [cursor=pointer]:
+            - /url: /collections/activewear
+        - listitem [ref=e47]:
+          - link "Men" [ref=e48] [cursor=pointer]:
+            - /url: /collections/mens-shorts
+        - listitem [ref=e49]:
+          - link "Sale" [ref=e50] [cursor=pointer]:
+            - /url: /collections/all-sales
+        - listitem [ref=e51]:
+          - link "Reviews" [ref=e52] [cursor=pointer]:
+            - /url: /pages/berlook-reviews
+    - link "general.navigation_menu.toggle_aria_label":
+      - /url: "#"
+  - main [ref=e53]:
+    - generic [ref=e54]:
+      - generic [ref=e57]:
+        - button "Previous" [ref=e58] [cursor=pointer]:
+          - img "Left" [ref=e59]
+        - listbox [ref=e62]:
+          - option [ref=e63]:
+            - link [ref=e64] [cursor=pointer]:
+              - /url: /collections/swimwear
+          - option [ref=e68]:
+            - link [ref=e69] [cursor=pointer]:
+              - /url: /pages/activewear-home-page
+          - option [ref=e73]:
+            - link [ref=e74] [cursor=pointer]:
+              - /url: /pages/plus-size-swimwear
+        - button "Next" [ref=e78] [cursor=pointer]:
+          - img "Right" [ref=e79]
+      - generic [ref=e82]:
+        - generic [ref=e84]:
+          - heading "Left Best Sellers Right" [level=1] [ref=e85]:
+            - link "Left" [ref=e86] [cursor=pointer]:
+              - /url: "#"
+              - img "Left" [ref=e87]
+            - link "Best Sellers" [ref=e89] [cursor=pointer]:
+              - /url: /collections/featured-collection
+            - link "Right" [ref=e90] [cursor=pointer]:
+              - /url: "#"
+              - img "Right" [ref=e91]
+          - link "View all" [ref=e94] [cursor=pointer]:
+            - /url: /collections/featured-collection
+          - generic [ref=e98]:
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - link "Navy Gold-Accented Bikini Top" [ref=e104] [cursor=pointer]:
+                  - /url: /products/navy-gold-accented-bikini-top
+                  - img "Women Knitted Nylon Bikinis Sustainable Bikinis - BERLOOK" [ref=e110]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e113]:
+                - link "Navy Gold-Accented Bikini Top HK$306 HKD Eco-friendly" [ref=e114] [cursor=pointer]:
+                  - /url: /products/navy-gold-accented-bikini-top
+                  - generic [ref=e115]: Navy Gold-Accented Bikini Top
+                  - text: 
+                  - generic [ref=e117]: HK$306 HKD
+                  - generic [ref=e119]: Eco-friendly
+                - generic [ref=e121]:
+                  - generic [ref=e122]:
+                    - link "Women Knitted Nylon Bikinis Sustainable Bikinis - BERLOOK" [ref=e123] [cursor=pointer]:
+                      - /url: /products/navy-gold-accented-bikini-top
+                      - img "Women Knitted Nylon Bikinis Sustainable Bikinis - BERLOOK" [ref=e126]
+                    - link "Women Knitted Polyester Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e127] [cursor=pointer]:
+                      - /url: /products/royal-blue-gold-accented-bikini-top
+                      - img "Women Knitted Polyester Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e130]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e131] [cursor=pointer]:
+                      - /url: /products/black-gold-accented-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e134]
+                    - link "Women Knitted Nylon blended Bikini Tops Wine Red Sustainable Bikinis - BERLOOK" [ref=e135] [cursor=pointer]:
+                      - /url: /products/wine-red-gold-accented-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Wine Red Sustainable Bikinis - BERLOOK" [ref=e138]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e139] [cursor=pointer]:
+                      - /url: /products/off-white-gold-accented-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e142]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e143] [cursor=pointer]:
+                      - /url: /products/brown-gold-accented-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e146]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e147] [cursor=pointer]:
+                      - /url: /products/red-gold-accented-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e150]
+                    - link "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e151] [cursor=pointer]:
+                      - /url: /products/yellow-gold-accented-bikini-top
+                      - img "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e154]
+                  - img [ref=e155]
+            - generic [ref=e160]:
+              - generic [ref=e161]:
+                - link "Navy Gold-Accented Bikini Bottom" [ref=e162] [cursor=pointer]:
+                  - /url: /products/navy-gold-accented-bikini-bottom
+                  - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e168]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e171]:
+                - link "Navy Gold-Accented Bikini Bottom HK$274 HKD Eco-friendly" [ref=e172] [cursor=pointer]:
+                  - /url: /products/navy-gold-accented-bikini-bottom
+                  - generic [ref=e173]: Navy Gold-Accented Bikini Bottom
+                  - text: 
+                  - generic [ref=e175]: HK$274 HKD
+                  - generic [ref=e177]: Eco-friendly
+                - generic [ref=e179]:
+                  - generic [ref=e180]:
+                    - link "Women Knitted Nylon blended Bikini Bottoms Black Sustainable Bikinis - BERLOOK" [ref=e181] [cursor=pointer]:
+                      - /url: /products/black-gold-accented-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Black Sustainable Bikinis - BERLOOK" [ref=e184]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e185] [cursor=pointer]:
+                      - /url: /products/brown-gold-accented-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e188]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e189] [cursor=pointer]:
+                      - /url: /products/red-gold-accented-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e192]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e193] [cursor=pointer]:
+                      - /url: /products/off-white-gold-accented-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e196]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Wine Red Sustainable Bikinis - BERLOOK" [ref=e197] [cursor=pointer]:
+                      - /url: /products/wine-red-gold-accented-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Wine Red Sustainable Bikinis - BERLOOK" [ref=e200]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e201] [cursor=pointer]:
+                      - /url: /products/royal-blue-textured-gold-accented-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e204]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e205] [cursor=pointer]:
+                      - /url: /products/navy-gold-accented-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e208]
+                    - link "Women's Knitted Nylon Bikini Bottoms Yellow Sustainable Bikinis - BERLOOK" [ref=e209] [cursor=pointer]:
+                      - /url: /products/yellow-gold-accented-bikini-bottom
+                      - img "Women's Knitted Nylon Bikini Bottoms Yellow Sustainable Bikinis - BERLOOK" [ref=e212]
+                  - img [ref=e213]
+            - generic [ref=e218]:
+              - generic [ref=e219]:
+                - link "Navy Twist Backless Bikini Top" [ref=e220] [cursor=pointer]:
+                  - /url: /products/navy-twist-backless-bikini-top
+                  - generic [ref=e221]:
+                    - img "Women Knitted Nylon Bikinis Navy Sustainable Bikinis - BERLOOK" [ref=e226]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e229]:
+                - link "Navy Twist Backless Bikini Top HK$274 HKD Eco-friendly" [ref=e230] [cursor=pointer]:
+                  - /url: /products/navy-twist-backless-bikini-top
+                  - generic [ref=e231]: Navy Twist Backless Bikini Top
+                  - text: 
+                  - generic [ref=e233]: HK$274 HKD
+                  - generic [ref=e235]: Eco-friendly
+                - generic [ref=e237]:
+                  - generic [ref=e238]:
+                    - link "Black Twist Backless Bikini Top Black Sustainable Bikinis - BERLOOK" [ref=e239] [cursor=pointer]:
+                      - /url: /products/black-twist-backless-bikini-top
+                      - img "Black Twist Backless Bikini Top Black Sustainable Bikinis - BERLOOK" [ref=e242]
+                    - link "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e243] [cursor=pointer]:
+                      - /url: /products/wine-red-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e246]
+                    - link "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e247] [cursor=pointer]:
+                      - /url: /products/off-white-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e250]
+                    - link "Women Knitted Nylon Bikinis Tops Blue Sustainable Bikinis - BERLOOK" [ref=e251] [cursor=pointer]:
+                      - /url: /products/blue-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Blue Sustainable Bikinis - BERLOOK" [ref=e254]
+                    - link "Red The Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e255] [cursor=pointer]:
+                      - /url: /products/red-twist-backless-bikini-top
+                      - img "Red The Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e258]
+                    - link "Women Knitted Nylon Bikinis Dark Coffee Sustainable Bikinis - BERLOOK" [ref=e259] [cursor=pointer]:
+                      - /url: /products/dark-coffee-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Dark Coffee Sustainable Bikinis - BERLOOK" [ref=e262]
+                    - link "Purple Twist Cross Back Bikini Top - Bikini Tops - BERLOOK" [ref=e263] [cursor=pointer]:
+                      - /url: /products/purple-twist-cross-back-bikini-top
+                      - img "Purple Twist Cross Back Bikini Top - Bikini Tops - BERLOOK" [ref=e266]
+                    - link "Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e267] [cursor=pointer]:
+                      - /url: /products/the-twist-backless-bikini-top
+                      - img "Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e270]
+                    - link "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e271] [cursor=pointer]:
+                      - /url: /products/yellow-ribbed-twist-bikini-top
+                      - img "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e274]
+                    - link "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e275] [cursor=pointer]:
+                      - /url: /products/light-green-textured-twist-cross-back-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e278]
+                    - link "Dark Purple Twist X-Cross Bikini Top" [ref=e279] [cursor=pointer]:
+                      - /url: /products/purple-twist-x-cross-bikini-top
+                      - img "Dark Purple Twist X-Cross Bikini Top" [ref=e282]
+                    - link "Coffee Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e283] [cursor=pointer]:
+                      - /url: /products/coffee-twist-backless-bikini-top
+                      - img "Coffee Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e286]
+                    - link "Women Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e287] [cursor=pointer]:
+                      - /url: /products/pink-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e290]
+                    - link "Purple Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e291] [cursor=pointer]:
+                      - /url: /products/the-twist-backless-bikini-top-1
+                      - img "Purple Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e294]
+                    - link "Twist Cross Back Bikini Top Yellow Sustainable Bikinis - BERLOOK" [ref=e295] [cursor=pointer]:
+                      - /url: /products/yellow-twist-cross-back-bikini-top
+                      - img "Twist Cross Back Bikini Top Yellow Sustainable Bikinis - BERLOOK" [ref=e298]
+                    - link "Women's Knit Nylon Bikini Top Sustainable Bikinis - BERLOOK" [ref=e299] [cursor=pointer]:
+                      - /url: /products/coral-red-twist-backless-bikini-top
+                      - img "Women's Knit Nylon Bikini Top Sustainable Bikinis - BERLOOK" [ref=e302]
+                    - link "Women Knitted Nylon Bikinis Navy Sustainable Bikinis - BERLOOK" [ref=e303] [cursor=pointer]:
+                      - /url: /products/navy-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Navy Sustainable Bikinis - BERLOOK" [ref=e306]
+                  - img [ref=e307]
+            - generic [ref=e312]:
+              - generic [ref=e313]:
+                - link "Navy Low Waisted Bikini Bottom" [ref=e314] [cursor=pointer]:
+                  - /url: /products/navy-low-waisted-bikini-bottom
+                  - generic [ref=e315]:
+                    - img "Women Knitted Nylon Bikini Bottoms Navy Sustainable Bikinis - BERLOOK" [ref=e320]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e323]:
+                - link "Navy Low Waisted Bikini Bottom HK$274 HKD Eco-friendly" [ref=e324] [cursor=pointer]:
+                  - /url: /products/navy-low-waisted-bikini-bottom
+                  - generic [ref=e325]: Navy Low Waisted Bikini Bottom
+                  - text: 
+                  - generic [ref=e327]: HK$274 HKD
+                  - generic [ref=e329]: Eco-friendly
+                - generic [ref=e331]:
+                  - generic [ref=e332]:
+                    - link "Black Low Waisted Bikini Bottom Black Sustainable Bikinis - BERLOOK" [ref=e333] [cursor=pointer]:
+                      - /url: /products/black-low-waisted-bikini-bottom
+                      - img "Black Low Waisted Bikini Bottom Black Sustainable Bikinis - BERLOOK" [ref=e336]
+                    - link "Cyan Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e337] [cursor=pointer]:
+                      - /url: /products/solid-low-waisted-bikini-bottom
+                      - img "Cyan Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e340]
+                    - link "Red Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e341] [cursor=pointer]:
+                      - /url: /products/red-solid-low-waisted-bikini-bottom
+                      - img "Red Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e344]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e345] [cursor=pointer]:
+                      - /url: /products/purple-natural-waisted-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e348]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e349] [cursor=pointer]:
+                      - /url: /products/wine-red-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e352]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e353] [cursor=pointer]:
+                      - /url: /products/off-white-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e356]
+                    - link "Coffee Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e357] [cursor=pointer]:
+                      - /url: /products/coffee-low-waisted-bikini-bottom
+                      - img "Coffee Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e360]
+                    - link "Women's Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e361] [cursor=pointer]:
+                      - /url: /products/yellow-ribbed-bikini-bottom
+                      - img "Women's Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e364]
+                    - link "Women Knitted Nylon Bikini Bottoms Blue Sustainable Bikinis - BERLOOK" [ref=e365] [cursor=pointer]:
+                      - /url: /products/blue-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Blue Sustainable Bikinis - BERLOOK" [ref=e368]
+                    - link "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e369] [cursor=pointer]:
+                      - /url: /products/pink-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e372]
+                    - link "Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e373] [cursor=pointer]:
+                      - /url: /products/purple-solid-low-waisted-bikini-bottom
+                      - img "Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e376]
+                    - link "Light Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e377] [cursor=pointer]:
+                      - /url: /products/solid-low-waisted-bikini-bottom-2
+                      - img "Light Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e380]
+                    - link "Solid Low Waisted Bikini Bottom Yellow Sustainable Bikinis - BERLOOK" [ref=e381] [cursor=pointer]:
+                      - /url: /products/yellow-solid-low-waisted-bikini-bottom
+                      - img "Solid Low Waisted Bikini Bottom Yellow Sustainable Bikinis - BERLOOK" [ref=e384]
+                    - link "Women's Knit Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e385] [cursor=pointer]:
+                      - /url: /products/coral-red-natural-waisted-bikini-bottom
+                      - img "Women's Knit Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e388]
+                    - link "Women Knitted Nylon Bikini Bottoms Navy Sustainable Bikinis - BERLOOK" [ref=e389] [cursor=pointer]:
+                      - /url: /products/navy-low-waisted-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Navy Sustainable Bikinis - BERLOOK" [ref=e392]
+                  - img [ref=e393]
+            - generic [ref=e398]:
+              - generic [ref=e399]:
+                - link "Navy Ribbed O-Ring Bikini Top" [ref=e400] [cursor=pointer]:
+                  - /url: /products/navy-ribbed-o-ring-bikini-top
+                  - img "Women Knitted Nylon Bikinis Sustainable Bikinis - BERLOOK" [ref=e406]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - link "Navy Ribbed O-Ring Bikini Top HK$298 HKD Eco-friendly" [ref=e410] [cursor=pointer]:
+                - /url: /products/navy-ribbed-o-ring-bikini-top
+                - generic [ref=e411]: Navy Ribbed O-Ring Bikini Top
+                - text: 
+                - generic [ref=e413]: HK$298 HKD
+                - generic [ref=e415]: Eco-friendly
+            - generic [ref=e419]:
+              - generic [ref=e420]:
+                - link "Navy Ribbed Bikini Bottom" [ref=e421] [cursor=pointer]:
+                  - /url: /products/navy-ribbed-bikini-bottom-1
+                  - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e427]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - link "Navy Ribbed Bikini Bottom HK$298 HKD Eco-friendly" [ref=e431] [cursor=pointer]:
+                - /url: /products/navy-ribbed-bikini-bottom-1
+                - generic [ref=e432]: Navy Ribbed Bikini Bottom
+                - text: 
+                - generic [ref=e434]: HK$298 HKD
+                - generic [ref=e436]: Eco-friendly
+            - generic [ref=e440]:
+              - generic [ref=e441]:
+                - link "Dark Coffee Double Strap Underwire Bikini Top" [ref=e442] [cursor=pointer]:
+                  - /url: /products/dark-coffee-double-strap-underwire-bikini-top
+                  - generic [ref=e443]:
+                    - img "Women Knitted Nylon Blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e448]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - link "Dark Coffee Double Strap Underwire Bikini Top HK$321 HKD Eco-friendly" [ref=e452] [cursor=pointer]:
+                - /url: /products/dark-coffee-double-strap-underwire-bikini-top
+                - generic [ref=e453]: Dark Coffee Double Strap Underwire Bikini Top
+                - text: 
+                - generic [ref=e455]: HK$321 HKD
+                - generic [ref=e457]: Eco-friendly
+            - generic [ref=e461]:
+              - generic [ref=e462]:
+                - link "Dark Coffee Pleated Bikini Bottom" [ref=e463] [cursor=pointer]:
+                  - /url: /products/dark-coffee-pleated-bikini-bottom
+                  - generic [ref=e464]:
+                    - img "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e469]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - link "Dark Coffee Pleated Bikini Bottom HK$274 HKD Eco-friendly" [ref=e473] [cursor=pointer]:
+                - /url: /products/dark-coffee-pleated-bikini-bottom
+                - generic [ref=e474]: Dark Coffee Pleated Bikini Bottom
+                - text: 
+                - generic [ref=e476]: HK$274 HKD
+                - generic [ref=e478]: Eco-friendly
+            - generic [ref=e482]:
+              - generic [ref=e483]:
+                - link "Dark Coffee Contrast Panel Halter Bikini Top" [ref=e484] [cursor=pointer]:
+                  - /url: /products/dark-coffee-contrast-panel-halter-bikini-top
+                  - generic [ref=e485]:
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - link "Dark Coffee Contrast Panel Halter Bikini Top HK$274 HKD Eco-friendly" [ref=e493] [cursor=pointer]:
+                - /url: /products/dark-coffee-contrast-panel-halter-bikini-top
+                - generic [ref=e494]: Dark Coffee Contrast Panel Halter Bikini Top
+                - text: 
+                - generic [ref=e496]: HK$274 HKD
+                - generic [ref=e498]: Eco-friendly
+            - generic [ref=e502]:
+              - generic [ref=e503]:
+                - link "Dark Coffee Ruched Bikini Bottom" [ref=e504] [cursor=pointer]:
+                  - /url: /products/dark-coffee-ruched-bikini-bottom
+                  - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e510]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e513]:
+                - link "Dark Coffee Ruched Bikini Bottom HK$274 HKD Eco-friendly" [ref=e514] [cursor=pointer]:
+                  - /url: /products/dark-coffee-ruched-bikini-bottom
+                  - generic [ref=e515]: Dark Coffee Ruched Bikini Bottom
+                  - text: 
+                  - generic [ref=e517]: HK$274 HKD
+                  - generic [ref=e519]: Eco-friendly
+                - generic [ref=e521]:
+                  - generic [ref=e522]:
+                    - link "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e523] [cursor=pointer]:
+                      - /url: /products/purple-ruched-bikini-bottom-1
+                      - img "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e526]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e527] [cursor=pointer]:
+                      - /url: /products/dark-coffee-ruched-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e530]
+                    - link "Women Knitted Nylon Blended Bikini Bottoms Blue Sustainable Bikinis - BERLOOK" [ref=e531] [cursor=pointer]:
+                      - /url: /products/blue-ruched-bikini-bottom-1
+                      - img "Women Knitted Nylon Blended Bikini Bottoms Blue Sustainable Bikinis - BERLOOK" [ref=e534]
+                    - link "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e535] [cursor=pointer]:
+                      - /url: /products/off-white-ruched-bikini-bottom
+                      - img "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e538]
+                    - link "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e539] [cursor=pointer]:
+                      - /url: /products/pink-ruched-bikini-bottom
+                      - img "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e542]
+                    - link "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e543] [cursor=pointer]:
+                      - /url: /products/burgundy-ruched-bikini-bottom
+                      - img "Women Knitted Nylon Blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e546]
+                  - img [ref=e547]
+            - generic [ref=e552]:
+              - generic [ref=e553]:
+                - link "Yellow Ribbed Twist Bikini Top" [ref=e554] [cursor=pointer]:
+                  - /url: /products/yellow-ribbed-twist-bikini-top
+                  - generic [ref=e555]:
+                    - img "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e560]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e563]:
+                - link "Yellow Ribbed Twist Bikini Top HK$274 HKD Eco-friendly" [ref=e564] [cursor=pointer]:
+                  - /url: /products/yellow-ribbed-twist-bikini-top
+                  - generic [ref=e565]: Yellow Ribbed Twist Bikini Top
+                  - text: 
+                  - generic [ref=e567]: HK$274 HKD
+                  - generic [ref=e569]: Eco-friendly
+                - generic [ref=e571]:
+                  - generic [ref=e572]:
+                    - link "Black Twist Backless Bikini Top Black Sustainable Bikinis - BERLOOK" [ref=e573] [cursor=pointer]:
+                      - /url: /products/black-twist-backless-bikini-top
+                      - img "Black Twist Backless Bikini Top Black Sustainable Bikinis - BERLOOK" [ref=e576]
+                    - link "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e577] [cursor=pointer]:
+                      - /url: /products/wine-red-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e580]
+                    - link "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e581] [cursor=pointer]:
+                      - /url: /products/off-white-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e584]
+                    - link "Women Knitted Nylon Bikinis Tops Blue Sustainable Bikinis - BERLOOK" [ref=e585] [cursor=pointer]:
+                      - /url: /products/blue-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Blue Sustainable Bikinis - BERLOOK" [ref=e588]
+                    - link "Red The Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e589] [cursor=pointer]:
+                      - /url: /products/red-twist-backless-bikini-top
+                      - img "Red The Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e592]
+                    - link "Women Knitted Nylon Bikinis Dark Coffee Sustainable Bikinis - BERLOOK" [ref=e593] [cursor=pointer]:
+                      - /url: /products/dark-coffee-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Dark Coffee Sustainable Bikinis - BERLOOK" [ref=e596]
+                    - link "Purple Twist Cross Back Bikini Top - Bikini Tops - BERLOOK" [ref=e597] [cursor=pointer]:
+                      - /url: /products/purple-twist-cross-back-bikini-top
+                      - img "Purple Twist Cross Back Bikini Top - Bikini Tops - BERLOOK" [ref=e600]
+                    - link "Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e601] [cursor=pointer]:
+                      - /url: /products/the-twist-backless-bikini-top
+                      - img "Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e604]
+                    - link "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e605] [cursor=pointer]:
+                      - /url: /products/yellow-ribbed-twist-bikini-top
+                      - img "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e608]
+                    - link "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e609] [cursor=pointer]:
+                      - /url: /products/light-green-textured-twist-cross-back-bikini-top
+                      - img "Women Knitted Nylon Bikinis Tops Sustainable Bikinis - BERLOOK" [ref=e612]
+                    - link "Dark Purple Twist X-Cross Bikini Top" [ref=e613] [cursor=pointer]:
+                      - /url: /products/purple-twist-x-cross-bikini-top
+                      - img "Dark Purple Twist X-Cross Bikini Top" [ref=e616]
+                    - link "Coffee Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e617] [cursor=pointer]:
+                      - /url: /products/coffee-twist-backless-bikini-top
+                      - img "Coffee Twist Backless Bikini Top Sustainable Bikinis - BERLOOK" [ref=e620]
+                    - link "Women Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e621] [cursor=pointer]:
+                      - /url: /products/pink-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e624]
+                    - link "Purple Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e625] [cursor=pointer]:
+                      - /url: /products/the-twist-backless-bikini-top-1
+                      - img "Purple Twist Backless Bikini Top - Bikini Tops - BERLOOK" [ref=e628]
+                    - link "Twist Cross Back Bikini Top Yellow Sustainable Bikinis - BERLOOK" [ref=e629] [cursor=pointer]:
+                      - /url: /products/yellow-twist-cross-back-bikini-top
+                      - img "Twist Cross Back Bikini Top Yellow Sustainable Bikinis - BERLOOK" [ref=e632]
+                    - link "Women's Knit Nylon Bikini Top Sustainable Bikinis - BERLOOK" [ref=e633] [cursor=pointer]:
+                      - /url: /products/coral-red-twist-backless-bikini-top
+                      - img "Women's Knit Nylon Bikini Top Sustainable Bikinis - BERLOOK" [ref=e636]
+                    - link "Women Knitted Nylon Bikinis Navy Sustainable Bikinis - BERLOOK" [ref=e637] [cursor=pointer]:
+                      - /url: /products/navy-twist-backless-bikini-top
+                      - img "Women Knitted Nylon Bikinis Navy Sustainable Bikinis - BERLOOK" [ref=e640]
+                  - img [ref=e641]
+            - generic [ref=e646]:
+              - generic [ref=e647]:
+                - link "Yellow Ribbed Bikini Bottom" [ref=e648] [cursor=pointer]:
+                  - /url: /products/yellow-ribbed-bikini-bottom
+                  - generic [ref=e649]:
+                    - img "Women's Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e654]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e657]:
+                - link "Yellow Ribbed Bikini Bottom HK$274 HKD Eco-friendly" [ref=e658] [cursor=pointer]:
+                  - /url: /products/yellow-ribbed-bikini-bottom
+                  - generic [ref=e659]: Yellow Ribbed Bikini Bottom
+                  - text: 
+                  - generic [ref=e661]: HK$274 HKD
+                  - generic [ref=e663]: Eco-friendly
+                - generic [ref=e665]:
+                  - generic [ref=e666]:
+                    - link "Black Low Waisted Bikini Bottom Black Sustainable Bikinis - BERLOOK" [ref=e667] [cursor=pointer]:
+                      - /url: /products/black-low-waisted-bikini-bottom
+                      - img "Black Low Waisted Bikini Bottom Black Sustainable Bikinis - BERLOOK" [ref=e670]
+                    - link "Cyan Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e671] [cursor=pointer]:
+                      - /url: /products/solid-low-waisted-bikini-bottom
+                      - img "Cyan Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e674]
+                    - link "Red Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e675] [cursor=pointer]:
+                      - /url: /products/red-solid-low-waisted-bikini-bottom
+                      - img "Red Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e678]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e679] [cursor=pointer]:
+                      - /url: /products/purple-natural-waisted-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e682]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e683] [cursor=pointer]:
+                      - /url: /products/wine-red-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e686]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e687] [cursor=pointer]:
+                      - /url: /products/off-white-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e690]
+                    - link "Coffee Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e691] [cursor=pointer]:
+                      - /url: /products/coffee-low-waisted-bikini-bottom
+                      - img "Coffee Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e694]
+                    - link "Women's Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e695] [cursor=pointer]:
+                      - /url: /products/yellow-ribbed-bikini-bottom
+                      - img "Women's Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e698]
+                    - link "Women Knitted Nylon Bikini Bottoms Blue Sustainable Bikinis - BERLOOK" [ref=e699] [cursor=pointer]:
+                      - /url: /products/blue-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Blue Sustainable Bikinis - BERLOOK" [ref=e702]
+                    - link "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e703] [cursor=pointer]:
+                      - /url: /products/pink-solid-bikini-bottom
+                      - img "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e706]
+                    - link "Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e707] [cursor=pointer]:
+                      - /url: /products/purple-solid-low-waisted-bikini-bottom
+                      - img "Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e710]
+                    - link "Light Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e711] [cursor=pointer]:
+                      - /url: /products/solid-low-waisted-bikini-bottom-2
+                      - img "Light Purple Solid Low Waisted Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e714]
+                    - link "Solid Low Waisted Bikini Bottom Yellow Sustainable Bikinis - BERLOOK" [ref=e715] [cursor=pointer]:
+                      - /url: /products/yellow-solid-low-waisted-bikini-bottom
+                      - img "Solid Low Waisted Bikini Bottom Yellow Sustainable Bikinis - BERLOOK" [ref=e718]
+                    - link "Women's Knit Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e719] [cursor=pointer]:
+                      - /url: /products/coral-red-natural-waisted-bikini-bottom
+                      - img "Women's Knit Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e722]
+                    - link "Women Knitted Nylon Bikini Bottoms Navy Sustainable Bikinis - BERLOOK" [ref=e723] [cursor=pointer]:
+                      - /url: /products/navy-low-waisted-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Navy Sustainable Bikinis - BERLOOK" [ref=e726]
+                  - img [ref=e727]
+            - generic [ref=e732]:
+              - generic [ref=e733]:
+                - link "Yellow Ribbed Front-Clasp Bikini Top" [ref=e734] [cursor=pointer]:
+                  - /url: /products/yellow-ribbed-front-clasp-bikini-top
+                  - generic [ref=e735]:
+                    - img "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e740]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e743]:
+                - link "Yellow Ribbed Front-Clasp Bikini Top HK$274 HKD Eco-friendly" [ref=e744] [cursor=pointer]:
+                  - /url: /products/yellow-ribbed-front-clasp-bikini-top
+                  - generic [ref=e745]: Yellow Ribbed Front-Clasp Bikini Top
+                  - text: 
+                  - generic [ref=e747]: HK$274 HKD
+                  - generic [ref=e749]: Eco-friendly
+                - generic [ref=e752]:
+                  - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e753] [cursor=pointer]:
+                    - /url: /products/light-blue-textured-front-closure-bikini-top
+                    - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e756]
+                  - link "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e757] [cursor=pointer]:
+                    - /url: /products/yellow-ribbed-front-clasp-bikini-top
+                    - img "Women's Knitted Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e760]
+            - generic [ref=e764]:
+              - generic [ref=e765]:
+                - link "Soft Yellow Beach Sarong" [ref=e766] [cursor=pointer]:
+                  - /url: /products/soft-yellow-beach-sarong
+                  - generic [ref=e767]:
+                    - img "Women knitted Rayon Cover-ups Yellow Sustainable Cover-ups - BERLOOK" [ref=e772]
+                    - generic:
+                      - generic:
+                        - generic: New in
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e775]:
+                - link "Soft Yellow Beach Sarong HK$337 HKD" [ref=e776] [cursor=pointer]:
+                  - /url: /products/soft-yellow-beach-sarong
+                  - generic [ref=e777]: Soft Yellow Beach Sarong
+                  - text: 
+                  - generic [ref=e779]: HK$337 HKD
+                - generic [ref=e782]:
+                  - link "Women knitted Rayon Cover-ups Sustainable Cover-ups - BERLOOK" [ref=e783] [cursor=pointer]:
+                    - /url: /products/black-wrap-cover-up-midi-skirt
+                    - img "Women knitted Rayon Cover-ups Sustainable Cover-ups - BERLOOK" [ref=e786]
+                  - link "Women knitted Rayon Cover-ups Off White Sustainable Cover-ups - BERLOOK" [ref=e787] [cursor=pointer]:
+                    - /url: /products/off-white-wrap-cover-up-midi-skirt
+                    - img "Women knitted Rayon Cover-ups Off White Sustainable Cover-ups - BERLOOK" [ref=e790]
+                  - link "Women knitted Rayon Cover-ups Wine Red Sustainable Cover-ups - BERLOOK" [ref=e791] [cursor=pointer]:
+                    - /url: /products/wine-red-wrap-cover-up-midi-skirt
+                    - img "Women knitted Rayon Cover-ups Wine Red Sustainable Cover-ups - BERLOOK" [ref=e794]
+                  - link "Women knitted Rayon Cover-ups Yellow Sustainable Cover-ups - BERLOOK" [ref=e795] [cursor=pointer]:
+                    - /url: /products/soft-yellow-beach-sarong
+                    - img "Women knitted Rayon Cover-ups Yellow Sustainable Cover-ups - BERLOOK" [ref=e798]
+            - generic [ref=e802]:
+              - generic [ref=e803]:
+                - link "Yellow Underwire Bikini Top" [ref=e804] [cursor=pointer]:
+                  - /url: /products/yellow-underwire-bikini-top
+                  - img "Women Knitted Nylon blended Bikini Tops Yellow Sustainable Bikinis - BERLOOK" [ref=e810]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e813]:
+                - link "Yellow Underwire Bikini Top HK$274 HKD Eco-friendly" [ref=e814] [cursor=pointer]:
+                  - /url: /products/yellow-underwire-bikini-top
+                  - generic [ref=e815]: Yellow Underwire Bikini Top
+                  - text: 
+                  - generic [ref=e817]: HK$274 HKD
+                  - generic [ref=e819]: Eco-friendly
+                - generic [ref=e821]:
+                  - generic [ref=e822]:
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e823] [cursor=pointer]:
+                      - /url: /products/wine-red-underwire-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e826]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e827] [cursor=pointer]:
+                      - /url: /products/black-underwire-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e830]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e831] [cursor=pointer]:
+                      - /url: /products/coffee-underwire-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e834]
+                    - link "Women Knitted Nylon blended Bikini Tops Yellow Sustainable Bikinis - BERLOOK" [ref=e835] [cursor=pointer]:
+                      - /url: /products/yellow-underwire-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Yellow Sustainable Bikinis - BERLOOK" [ref=e838]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e839] [cursor=pointer]:
+                      - /url: /products/off-white-underwire-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e842]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e843] [cursor=pointer]:
+                      - /url: /products/blue-ribbed-underwire-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e846]
+                  - img [ref=e847]
+            - generic [ref=e852]:
+              - generic [ref=e853]:
+                - link "Yellow Full Coverage Bikini Bottom" [ref=e854] [cursor=pointer]:
+                  - /url: /products/yellow-full-coverage-bikini-bottom
+                  - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e860]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e863]:
+                - link "Yellow Full Coverage Bikini Bottom HK$282 HKD Eco-friendly" [ref=e864] [cursor=pointer]:
+                  - /url: /products/yellow-full-coverage-bikini-bottom
+                  - generic [ref=e865]: Yellow Full Coverage Bikini Bottom
+                  - text: 
+                  - generic [ref=e867]: HK$282 HKD
+                  - generic [ref=e869]: Eco-friendly
+                - generic [ref=e871]:
+                  - generic [ref=e872]:
+                    - link "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e873] [cursor=pointer]:
+                      - /url: /products/black-full-coverage-bikini-bottom
+                      - img "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e876]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Wine Red Sustainable Bikinis - BERLOOK" [ref=e877] [cursor=pointer]:
+                      - /url: /products/wine-red-full-coverage-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Wine Red Sustainable Bikinis - BERLOOK" [ref=e880]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e881] [cursor=pointer]:
+                      - /url: /products/off-white-full-coverage-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e884]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e885] [cursor=pointer]:
+                      - /url: /products/coffee-full-coverage-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e888]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e889] [cursor=pointer]:
+                      - /url: /products/yellow-full-coverage-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e892]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e893] [cursor=pointer]:
+                      - /url: /products/blue-full-coverage-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e896]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e897] [cursor=pointer]:
+                      - /url: /products/navy-full-coverage-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e900]
+                  - img [ref=e901]
+            - generic [ref=e906]:
+              - generic [ref=e907]:
+                - link "Yellow Bloom Textured Bikini Top" [ref=e908] [cursor=pointer]:
+                  - /url: /products/yellow-bloom-textured-bikini-top
+                  - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e914]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e917]:
+                - link "Yellow Bloom Textured Bikini Top HK$274 HKD Eco-friendly" [ref=e918] [cursor=pointer]:
+                  - /url: /products/yellow-bloom-textured-bikini-top
+                  - generic [ref=e919]: Yellow Bloom Textured Bikini Top
+                  - text: 
+                  - generic [ref=e921]: HK$274 HKD
+                  - generic [ref=e923]: Eco-friendly
+                - generic [ref=e926]:
+                  - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e927] [cursor=pointer]:
+                    - /url: /products/light-blue-bloom-textured-bikini-top
+                    - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e930]
+                  - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e931] [cursor=pointer]:
+                    - /url: /products/yellow-bloom-textured-bikini-top
+                    - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e934]
+                  - link "Women Knitted Polyester Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e935] [cursor=pointer]:
+                    - /url: /products/light-green-textured-x-cross-bikini-top
+                    - img "Women Knitted Polyester Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e938]
+                  - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e939] [cursor=pointer]:
+                    - /url: /products/pink-bloom-textured-bikini-top
+                    - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e942]
+            - generic [ref=e946]:
+              - generic [ref=e947]:
+                - link "Yellow Textured Tie Bikini Bottom" [ref=e948] [cursor=pointer]:
+                  - /url: /products/yellow-textured-tie-bikini-bottom
+                  - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e954]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e957]:
+                - link "Yellow Textured Tie Bikini Bottom HK$274 HKD Eco-friendly" [ref=e958] [cursor=pointer]:
+                  - /url: /products/yellow-textured-tie-bikini-bottom
+                  - generic [ref=e959]: Yellow Textured Tie Bikini Bottom
+                  - text: 
+                  - generic [ref=e961]: HK$274 HKD
+                  - generic [ref=e963]: Eco-friendly
+                - generic [ref=e966]:
+                  - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e967] [cursor=pointer]:
+                    - /url: /products/light-blue-textured-tie-bikini-bottom
+                    - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e970]
+                  - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e971] [cursor=pointer]:
+                    - /url: /products/yellow-textured-tie-bikini-bottom
+                    - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e974]
+                  - link "Women's Knitted Polyester Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e975] [cursor=pointer]:
+                    - /url: /products/light-green-textured-tie-bikini-bottom
+                    - img "Women's Knitted Polyester Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e978]
+                  - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e979] [cursor=pointer]:
+                    - /url: /products/pink-textured-tie-bikini-bottom
+                    - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e982]
+            - generic [ref=e986]:
+              - generic [ref=e987]:
+                - link "Yellow Textured Cutout O-Ring Bikini Top" [ref=e988] [cursor=pointer]:
+                  - /url: /products/yellow-textured-cutout-o-ring-bikini-top
+                  - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e994]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e997]:
+                - link "Yellow Textured Cutout O-Ring Bikini Top HK$290 HKD Eco-friendly" [ref=e998] [cursor=pointer]:
+                  - /url: /products/yellow-textured-cutout-o-ring-bikini-top
+                  - generic [ref=e999]: Yellow Textured Cutout O-Ring Bikini Top
+                  - text: 
+                  - generic [ref=e1001]: HK$290 HKD
+                  - generic [ref=e1003]: Eco-friendly
+                - generic [ref=e1005]:
+                  - generic [ref=e1006]:
+                    - link "Ruched Floral Cutout Bikini Top - Bikini Tops - BERLOOK" [ref=e1007] [cursor=pointer]:
+                      - /url: /products/ruched-floral-cutout-bikini-top
+                      - img "Ruched Floral Cutout Bikini Top - Bikini Tops - BERLOOK" [ref=e1010]
+                    - link "Ruched Cutout Floral Bikini Top - Bikini Tops - BERLOOK" [ref=e1011] [cursor=pointer]:
+                      - /url: /products/ruched-cutout-floral-bikini-top
+                      - img "Ruched Cutout Floral Bikini Top - Bikini Tops - BERLOOK" [ref=e1014]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1015] [cursor=pointer]:
+                      - /url: /products/yellow-textured-cutout-o-ring-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1018]
+                    - link "Women Woven Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1019] [cursor=pointer]:
+                      - /url: /products/light-blue-textured-cutout-o-ring-bikini-top
+                      - img "Women Woven Nylon Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1022]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1023] [cursor=pointer]:
+                      - /url: /products/blue-cutout-o-ring-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1026]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1027] [cursor=pointer]:
+                      - /url: /products/light-blue-floral-textured-cutout-o-ring-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1030]
+                    - link "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1031] [cursor=pointer]:
+                      - /url: /products/pink-textured-cutout-o-ring-bikini-top
+                      - img "Women Knitted Nylon blended Bikini Tops Sustainable Bikinis - BERLOOK" [ref=e1034]
+                  - img [ref=e1035]
+            - generic [ref=e1040]:
+              - generic [ref=e1041]:
+                - link "Yellow Textured O-Ring Bikini Bottom" [ref=e1042] [cursor=pointer]:
+                  - /url: /products/yellow-textured-o-ring-bikini-bottom
+                  - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1048]
+                - link "Previous":
+                  - /url: "#"
+                  - img "Left"
+                - link "Previous":
+                  - /url: "#"
+                  - img "Right"
+              - generic [ref=e1051]:
+                - link "Yellow Textured O-Ring Bikini Bottom HK$274 HKD Eco-friendly" [ref=e1052] [cursor=pointer]:
+                  - /url: /products/yellow-textured-o-ring-bikini-bottom
+                  - generic [ref=e1053]: Yellow Textured O-Ring Bikini Bottom
+                  - text: 
+                  - generic [ref=e1055]: HK$274 HKD
+                  - generic [ref=e1057]: Eco-friendly
+                - generic [ref=e1059]:
+                  - generic [ref=e1060]:
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1061] [cursor=pointer]:
+                      - /url: /products/orange-o-ring-textured-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1064]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1065] [cursor=pointer]:
+                      - /url: /products/orange-textured-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1068]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1069] [cursor=pointer]:
+                      - /url: /products/yellow-textured-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1072]
+                    - link "Dark Coffee Lurex O-Ring Bikini Bottom" [ref=e1073] [cursor=pointer]:
+                      - /url: /products/dark-coffee-lurex-o-ring-bikini-bottom
+                      - img "Dark Coffee Lurex O-Ring Bikini Bottom" [ref=e1076]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1077] [cursor=pointer]:
+                      - /url: /products/wine-red-textured-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1080]
+                    - link "O-Ring High Cut Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e1081] [cursor=pointer]:
+                      - /url: /products/o-ring-high-cut-bikini-bottom-5
+                      - img "O-Ring High Cut Bikini Bottom - Bikini Bottoms - BERLOOK" [ref=e1084]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1085] [cursor=pointer]:
+                      - /url: /products/light-blue-textured-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1088]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1089] [cursor=pointer]:
+                      - /url: /products/purple-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1092]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1093] [cursor=pointer]:
+                      - /url: /products/light-blue-floral-textured-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1096]
+                    - link "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e1097] [cursor=pointer]:
+                      - /url: /products/blue-textured-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon Bikini bottoms Sustainable Bikinis - BERLOOK" [ref=e1100]
+                    - link "Women Knitted Polyester Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1101] [cursor=pointer]:
+                      - /url: /products/yellow-textured-floral-o-ring-bikini-bottom
+                      - img "Women Knitted Polyester Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1104]
+                    - link "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1105] [cursor=pointer]:
+                      - /url: /products/orange-textured-bikini-bottom
+                      - img "Women Knitted Nylon Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1108]
+                    - link "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1109] [cursor=pointer]:
+                      - /url: /products/pink-textured-o-ring-bikini-bottom
+                      - img "Women Knitted Nylon blended Bikini Bottoms Sustainable Bikinis - BERLOOK" [ref=e1112]
+                  - img [ref=e1113]
+        - link "Close quick buy" [ref=e1115] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e1116]
+      - link [ref=e1124] [cursor=pointer]:
+        - /url: /collections/all-sales
+      - generic [ref=e1131]:
+        - heading [level=1] [ref=e1132]
+        - generic [ref=e1134]:
+          - link [ref=e1137] [cursor=pointer]:
+            - /url: /collections/bikinis
+          - link [ref=e1144] [cursor=pointer]:
+            - /url: /collections/one-pieces
+          - link [ref=e1151] [cursor=pointer]:
+            - /url: /collections/activewear
+          - link [ref=e1158] [cursor=pointer]:
+            - /url: /collections/plus-size-swimwear
+      - generic [ref=e1167]:
+        - link [ref=e1169] [cursor=pointer]:
+          - /url: /collections/glitter-swimsuits
+        - link [ref=e1172] [cursor=pointer]:
+          - /url: /collections/printed-swimwear
+      - generic [ref=e1175]:
+        - generic [ref=e1176]:
+          - paragraph [ref=e1178]: "Recommended by 12,000 Influencers: BERLOOK Swimwear – The Best Choice for Ultimate Coverage and Support"
+          - paragraph [ref=e1180]: "Swimwear Trend Alert: This Summer's Hottest Colors – BERLOOK Brings You the Ultimate Summer Look"
+          - paragraph [ref=e1182]: Vogue Retail Approved Accessories & Swimwear For Your Next Getaway
+          - paragraph [ref=e1184]: "Make Waves This Summer: BERLOOK's 4 Must-Have Swimsuit Styles"
+          - paragraph [ref=e1186]: Best Swimwear 2025
+        - generic [ref=e1188]:
+          - generic [ref=e1189] [cursor=pointer]:
+            - img "ELLE"
+          - generic [ref=e1190] [cursor=pointer]:
+            - img "BAZAAR"
+          - generic [ref=e1191] [cursor=pointer]:
+            - img "Vogue"
+          - generic [ref=e1192] [cursor=pointer]:
+            - img "MARIECLAIRE"
+          - generic [ref=e1193] [cursor=pointer]:
+            - img "Forbes"
+      - generic [ref=e1198]:
+        - generic [ref=e1199]:
+          - heading "Go Green Together" [level=2] [ref=e1200]
+          - generic [ref=e1201]: Better for You & The Planet
+        - list [ref=e1202]:
+          - listitem [ref=e1203]:
+            - img [ref=e1204]
+            - generic [ref=e1249]: Better Materials
+            - generic [ref=e1250]: Certified Guarantee
+          - listitem [ref=e1251]:
+            - img [ref=e1252]
+            - generic [ref=e1265]: Sustainably Made
+            - generic [ref=e1266]: More Eco-friendly
+          - listitem [ref=e1267]:
+            - img [ref=e1268]
+            - generic [ref=e1292]: Green Packaging
+            - generic [ref=e1293]: Reduce Environmental Impact
+          - listitem [ref=e1294]:
+            - img [ref=e1295]
+            - generic [ref=e1311]: Small Batch Production
+            - generic [ref=e1312]: Zero-waste Business
+      - generic [ref=e1318]:
+        - link [ref=e1320] [cursor=pointer]:
+          - /url: /collections/econyl-swimwear
+        - link "Recycled Shop Swimsuits >" [ref=e1323] [cursor=pointer]:
+          - /url: https://www.berlook.com/pages/sustainable-swimwear
+          - generic [ref=e1327]:
+            - heading "Recycled" [level=2] [ref=e1328]
+            - generic [ref=e1329]: Shop Swimsuits >
+        - link "Biodegradable Shop Linen >" [ref=e1331] [cursor=pointer]:
+          - /url: https://www.berlook.com/pages/linen-collection
+          - generic [ref=e1335]:
+            - heading "Biodegradable" [level=2] [ref=e1336]
+            - generic [ref=e1337]: Shop Linen >
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - heading [level=2]
+      - generic [ref=e1341]:
+        - link [ref=e1343] [cursor=pointer]:
+          - /url: /pages/our-story
+        - generic [ref=e1349]:
+          - heading "Our Story" [level=2] [ref=e1350]
+          - paragraph [ref=e1352]: BERLOOK is dedicated to brings innovation to design, so women wearing our swimwear feel free and beautiful while helping clean up the environment. There are more than 2,914,567 plastic bottles have been recycled to make our swimsuits - saved from landfill and kept out of our oceans.
+          - link "Learn More" [ref=e1354] [cursor=pointer]:
+            - /url: /pages/our-story
+      - generic [ref=e1358]:
+        - link [ref=e1360] [cursor=pointer]:
+          - /url: /pages/sustainability
+        - generic [ref=e1366]:
+          - heading "Sustainability Commitments" [level=2] [ref=e1367]
+          - paragraph [ref=e1369]: We're committed to sustainable materials, green packaging and the continuous improvement of the supply chain for the sake of our world, reducing the environmental footprints as much as we can.
+          - link "Read more" [ref=e1371] [cursor=pointer]:
+            - /url: /pages/sustainability
+      - generic [ref=e1375]:
+        - heading "@berlookofficial" [level=2] [ref=e1376]
+        - link "Follow & Tag Us on Instagram >" [ref=e1378] [cursor=pointer]:
+          - /url: https://www.instagram.com/berlookofficial/
+      - link [ref=e1382] [cursor=pointer]:
+        - /url: /collections/all-sales
+  - generic [ref=e1388]:
+    - generic [ref=e1390]:
+      - navigation "Secondary navigation" [ref=e1391]:
+        - heading "ABOUT" [level=6] [ref=e1392]
+        - list [ref=e1393]:
+          - listitem [ref=e1394]:
+            - link "Our Story" [ref=e1395] [cursor=pointer]:
+              - /url: /pages/our-story
+          - listitem [ref=e1396]:
+            - link "Our Fabrics" [ref=e1397] [cursor=pointer]:
+              - /url: /pages/our-fabrics
+          - listitem [ref=e1398]:
+            - link "Sustainability" [ref=e1399] [cursor=pointer]:
+              - /url: /pages/sustainability
+          - listitem [ref=e1400]:
+            - link "1% for Climate" [ref=e1401] [cursor=pointer]:
+              - /url: https://climate.stripe.com/17vTT3
+          - listitem [ref=e1402]:
+            - link "Ethical Production" [ref=e1403] [cursor=pointer]:
+              - /url: /pages/ethical-production
+          - listitem [ref=e1404]:
+            - link "Social Responsibility" [ref=e1405] [cursor=pointer]:
+              - /url: /pages/berlook-social-responsibility
+          - listitem [ref=e1406]:
+            - link "Review" [ref=e1407] [cursor=pointer]:
+              - /url: /pages/berlook-reviews
+          - listitem [ref=e1408]:
+            - link "Lookbook" [ref=e1409] [cursor=pointer]:
+              - /url: /pages/berlook-lookbook
+          - listitem [ref=e1410]:
+            - link "Refer Friend & Get 20% Off!" [ref=e1411] [cursor=pointer]:
+              - /url: https://www.berlook.com/pages/give-15-off-get-20-off
+          - listitem [ref=e1412]:
+            - link "Collaborate with BERLOOK" [ref=e1413] [cursor=pointer]:
+              - /url: /pages/web-celebrity
+          - listitem [ref=e1414]:
+            - link "Affiliate Program" [ref=e1415] [cursor=pointer]:
+              - /url: /pages/affiliate-program
+      - navigation "Secondary navigation" [ref=e1416]:
+        - heading "HELP" [level=6] [ref=e1417]
+        - list [ref=e1418]:
+          - listitem [ref=e1419]:
+            - link "Contact Us" [ref=e1420] [cursor=pointer]:
+              - /url: /pages/contact-us-new
+          - listitem [ref=e1421]:
+            - link "Swimsuit Coverage Guide" [ref=e1422] [cursor=pointer]:
+              - /url: /pages/swimsuit-coverage-guide
+          - listitem [ref=e1423]:
+            - link "Returns & Exchanges" [ref=e1424] [cursor=pointer]:
+              - /url: /policies/refund-policy
+          - listitem [ref=e1425]:
+            - link "Payment Method" [ref=e1426] [cursor=pointer]:
+              - /url: /pages/payment-method
+          - listitem [ref=e1427]:
+            - link "Shipping Info" [ref=e1428] [cursor=pointer]:
+              - /url: /policies/shipping-policy
+          - listitem [ref=e1429]:
+            - link "FAQ" [ref=e1430] [cursor=pointer]:
+              - /url: https://www.berlook.com/pages/faqs
+      - generic [ref=e1431]:
+        - img "BERLOOK" [ref=e1435]
+        - list [ref=e1438]:
+          - listitem [ref=e1439]:
+            - link "Facebook" [ref=e1440] [cursor=pointer]:
+              - /url: https://www.facebook.com/Berlook-243319800932668
+              - img [ref=e1441]
+          - listitem [ref=e1443]:
+            - link "Youtube" [ref=e1444] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCJ_P-xJnncRElcp2S-UMztg
+              - img "Youtube" [ref=e1445]
+          - listitem [ref=e1449]:
+            - link "Instagram" [ref=e1450] [cursor=pointer]:
+              - /url: https://www.instagram.com/berlookofficial/
+              - img "Instagram" [ref=e1451]
+          - listitem [ref=e1455]:
+            - link "Pinterest" [ref=e1456] [cursor=pointer]:
+              - /url: https://www.pinterest.com/berlook_official
+              - img "Pinterest" [ref=e1457]
+      - generic [ref=e1461]:
+        - heading "SUBSCRIBE AND" [level=6] [ref=e1462]
+        - paragraph [ref=e1464]:
+          - strong [ref=e1465]: GET 10% OFF
+        - generic [ref=e1467]:
+          - paragraph [ref=e1468]:
+            - textbox "Email" [ref=e1469]:
+              - /placeholder: Enter email
+          - button "Sign up" [ref=e1470] [cursor=pointer]
+    - generic [ref=e1472]:
+      - generic [ref=e1473]:
+        - generic [ref=e1474]:
+          - img "PayPal" [ref=e1475]
+          - img "Visa" [ref=e1481]
+          - img "Mastercard" [ref=e1485]
+          - img "Maestro" [ref=e1491]
+          - img "American Express" [ref=e1497]
+          - img "JCB" [ref=e1506]
+          - img "Discover" [ref=e1515]
+          - img "Diners Club" [ref=e1524]
+          - img "Union Pay" [ref=e1528]
+          - img "Visa Electron" [ref=e1534]
+          - img "Apple Pay" [ref=e1538]
+          - img "Google Pay" [ref=e1549]
+          - img "Afterpay" [ref=e1557]
+          - img "Klarna" [ref=e1560]
+        - navigation "Secondary navigation" [ref=e1565]:
+          - listitem [ref=e1566]:
+            - link "care@berlook.com" [ref=e1567] [cursor=pointer]:
+              - /url: /pages/contact-us-new
+          - listitem [ref=e1568]:
+            - link "Privacy Policy" [ref=e1569] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+          - listitem [ref=e1570]:
+            - link "Terms of Service" [ref=e1571] [cursor=pointer]:
+              - /url: /policies/terms-of-service
+          - listitem [ref=e1572]:
+            - link "Site Map" [ref=e1573] [cursor=pointer]:
+              - /url: /pages/sitemap
+      - generic [ref=e1574]:
+        - generic [ref=e1577]:
+          - heading "Language" [level=2] [ref=e1578]
+          - button "English Down" [ref=e1580] [cursor=pointer]:
+            - text: English
+            - img "Down"
+        - generic [ref=e1582]:
+          - text: © 2026
+          - link "BERLOOK All Rights Reserved" [ref=e1583] [cursor=pointer]:
+            - /url: /
+          - text: .
+  - iframe [ref=e1584]:
+    
+  - generic [ref=e1586] [cursor=pointer]:
+    - generic [ref=e1587]: HKD
+    - list:
+      - listitem: US Dollar
+      - listitem: Euro
+      - listitem: British Pound Sterling
+      - listitem: Canadian Dollar
+      - listitem: Australian Dollar
+      - listitem: Hong Kong Dollar
+      - listitem: Japanese Yen
+      - listitem: Malaysian Ringgit
+      - listitem: Mexican Peso
+      - listitem: New Taiwan Dollar
+      - listitem: United Arab Emirates Dirham
+      - listitem: New Zealand Dollar
+      - listitem: Singapore Dollar
+      - listitem: South Korean Won
+      - listitem: South African Rand
+  - link "Toggle menu":
+    - /url: "#"

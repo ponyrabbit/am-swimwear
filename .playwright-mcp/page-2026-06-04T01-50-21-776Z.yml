@@ -1,0 +1,498 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: 🎉 AM Swimwear New Collection · Free Shipping Worldwide
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - button "Menu" [ref=e6] [cursor=pointer]: ☰
+        - link "AM" [ref=e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=e9]:
+        - link "中文" [ref=e10] [cursor=pointer]:
+          - /url: "?lang=zh"
+        - link "EN" [ref=e11] [cursor=pointer]:
+          - /url: "?lang=en"
+        - link "BM" [ref=e12] [cursor=pointer]:
+          - /url: "?lang=my"
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - img "AM SWIMWEAR Summer Collection" [ref=e15]
+      - generic:
+        - heading "AM SWIMWEAR Summer Collection" [level=2]
+    - generic [ref=e17]:
+      - heading "Burkini" [level=3] [ref=e18]
+      - generic [ref=e19]:
+        - link "Elegant Black Burkini Swimwear Elegant Black Burkini Swimwear $59.00 / RM 259 High-stretch fabric, UPF50+ sun protection, quick-dry, perfect for water activities" [ref=e20] [cursor=pointer]:
+          - /url: /product?id=1
+          - img "Elegant Black Burkini Swimwear" [ref=e22]
+          - generic [ref=e23]:
+            - paragraph [ref=e24]: Elegant Black Burkini Swimwear
+            - text: $59.00 / RM 259
+            - paragraph [ref=e25]: High-stretch fabric, UPF50+ sun protection, quick-dry, perfect for water activities
+        - link "Navy Sports Burkini Set Navy Sports Burkini Set $65.00 / RM 289 3-piece set (hijab+top+pants), breathable quick-dry, modest fashion" [ref=e26] [cursor=pointer]:
+          - /url: /product?id=2
+          - img "Navy Sports Burkini Set" [ref=e28]
+          - generic [ref=e29]:
+            - paragraph [ref=e30]: Navy Sports Burkini Set
+            - text: $65.00 / RM 289
+            - paragraph [ref=e31]: 3-piece set (hijab+top+pants), breathable quick-dry, modest fashion
+        - link "Floral Print Burkini Swimsuit Floral Print Burkini Swimsuit $55.00 / RM 239 Elegant floral pattern, built-in padded bra, comfortable & opaque" [ref=e32] [cursor=pointer]:
+          - /url: /product?id=3
+          - img "Floral Print Burkini Swimsuit" [ref=e34]
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: Floral Print Burkini Swimsuit
+            - text: $55.00 / RM 239
+            - paragraph [ref=e37]: Elegant floral pattern, built-in padded bra, comfortable & opaque
+    - generic [ref=e38]:
+      - img "ACTIVE SWIMWEAR" [ref=e39]
+      - generic:
+        - heading "ACTIVE SWIMWEAR" [level=2]
+    - generic [ref=e41]:
+      - heading "Bikini" [level=3] [ref=e42]
+      - generic [ref=e43]:
+        - link "Navy Gold-Accented Bikini Top Navy Gold-Accented Bikini Top $39.00 / RM 169 Removable soft cups, high-stretch recycled fabric, 3/4 cup coverage" [ref=e44] [cursor=pointer]:
+          - /url: /product?id=4
+          - img "Navy Gold-Accented Bikini Top" [ref=e46]
+          - generic [ref=e47]:
+            - paragraph [ref=e48]: Navy Gold-Accented Bikini Top
+            - text: $39.00 / RM 169
+            - paragraph [ref=e49]: Removable soft cups, high-stretch recycled fabric, 3/4 cup coverage
+        - link "Navy Gold-Accented Bikini Bottom Navy Gold-Accented Bikini Bottom $35.00 / RM 149 Mid-rise, moderate coverage, soft skin-friendly fabric" [ref=e50] [cursor=pointer]:
+          - /url: /product?id=5
+          - img "Navy Gold-Accented Bikini Bottom" [ref=e52]
+          - generic [ref=e53]:
+            - paragraph [ref=e54]: Navy Gold-Accented Bikini Bottom
+            - text: $35.00 / RM 149
+            - paragraph [ref=e55]: Mid-rise, moderate coverage, soft skin-friendly fabric
+        - link "Black Twist Backless Bikini Top Black Twist Backless Bikini Top $35.00 / RM 149 Cross-strap design, sexy backless, ribbed texture fabric" [ref=e56] [cursor=pointer]:
+          - /url: /product?id=6
+          - img "Black Twist Backless Bikini Top" [ref=e58]
+          - generic [ref=e59]:
+            - paragraph [ref=e60]: Black Twist Backless Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e61]: Cross-strap design, sexy backless, ribbed texture fabric
+        - link "Red Twist Backless Bikini Top Red Twist Backless Bikini Top $35.00 / RM 149 Vibrant red, cross-tie straps, high-stretch ribbed fabric" [ref=e62] [cursor=pointer]:
+          - /url: /product?id=7
+          - img "Red Twist Backless Bikini Top" [ref=e64]
+          - generic [ref=e65]:
+            - paragraph [ref=e66]: Red Twist Backless Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e67]: Vibrant red, cross-tie straps, high-stretch ribbed fabric
+        - link "Wine Red Twist Backless Bikini Top Wine Red Twist Backless Bikini Top $35.00 / RM 149 Premium wine red, minimalist design, complements all skin tones" [ref=e68] [cursor=pointer]:
+          - /url: /product?id=8
+          - img "Wine Red Twist Backless Bikini Top" [ref=e70]
+          - generic [ref=e71]:
+            - paragraph [ref=e72]: Wine Red Twist Backless Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e73]: Premium wine red, minimalist design, complements all skin tones
+        - link "Off-White Twist Backless Bikini Top Off-White Twist Backless Bikini Top $35.00 / RM 149 Pure white, minimalist design, vacation essential" [ref=e74] [cursor=pointer]:
+          - /url: /product?id=9
+          - img "Off-White Twist Backless Bikini Top" [ref=e76]
+          - generic [ref=e77]:
+            - paragraph [ref=e78]: Off-White Twist Backless Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e79]: Pure white, minimalist design, vacation essential
+        - link "Blue Twist Backless Bikini Top Blue Twist Backless Bikini Top $35.00 / RM 149 Refreshing blue, summer ocean vibe, ribbed fabric" [ref=e80] [cursor=pointer]:
+          - /url: /product?id=10
+          - img "Blue Twist Backless Bikini Top" [ref=e82]
+          - generic [ref=e83]:
+            - paragraph [ref=e84]: Blue Twist Backless Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e85]: Refreshing blue, summer ocean vibe, ribbed fabric
+        - link "Purple Twist Cross Back Bikini Top Purple Twist Cross Back Bikini Top $35.00 / RM 149 Romantic purple tone, cross-back detail, photogenic" [ref=e86] [cursor=pointer]:
+          - /url: /product?id=11
+          - img "Purple Twist Cross Back Bikini Top" [ref=e88]
+          - generic [ref=e89]:
+            - paragraph [ref=e90]: Purple Twist Cross Back Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e91]: Romantic purple tone, cross-back detail, photogenic
+        - link "Dark Coffee Twist Backless Bikini Top Dark Coffee Twist Backless Bikini Top $35.00 / RM 149 Vintage coffee tone, premium texture, stand out from the crowd" [ref=e92] [cursor=pointer]:
+          - /url: /product?id=12
+          - img "Dark Coffee Twist Backless Bikini Top" [ref=e94]
+          - generic [ref=e95]:
+            - paragraph [ref=e96]: Dark Coffee Twist Backless Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e97]: Vintage coffee tone, premium texture, stand out from the crowd
+        - link "Black Low Waisted Bikini Bottom Black Low Waisted Bikini Bottom $35.00 / RM 149 Low-rise, mid-cut leg, classic black goes with everything" [ref=e98] [cursor=pointer]:
+          - /url: /product?id=13
+          - img "Black Low Waisted Bikini Bottom" [ref=e100]
+          - generic [ref=e101]:
+            - paragraph [ref=e102]: Black Low Waisted Bikini Bottom
+            - text: $35.00 / RM 149
+            - paragraph [ref=e103]: Low-rise, mid-cut leg, classic black goes with everything
+        - link "Navy Ribbed O-Ring Bikini Top Navy Ribbed O-Ring Bikini Top $38.00 / RM 165 Metal O-ring accent, sexy cutout design, ribbed fabric" [ref=e104] [cursor=pointer]:
+          - /url: /product?id=14
+          - img "Navy Ribbed O-Ring Bikini Top" [ref=e106]
+          - generic [ref=e107]:
+            - paragraph [ref=e108]: Navy Ribbed O-Ring Bikini Top
+            - text: $38.00 / RM 165
+            - paragraph [ref=e109]: Metal O-ring accent, sexy cutout design, ribbed fabric
+        - link "Dark Coffee Underwire Bikini Top Dark Coffee Underwire Bikini Top $41.00 / RM 179 Underwire support, perfect lift, double strap design" [ref=e110] [cursor=pointer]:
+          - /url: /product?id=15
+          - img "Dark Coffee Underwire Bikini Top" [ref=e112]
+          - generic [ref=e113]:
+            - paragraph [ref=e114]: Dark Coffee Underwire Bikini Top
+            - text: $41.00 / RM 179
+            - paragraph [ref=e115]: Underwire support, perfect lift, double strap design
+        - link "Dark Coffee Pleated Bikini Bottom Dark Coffee Pleated Bikini Bottom $35.00 / RM 149 Pleated design flatters curves, mid-rise comfort, moderate coverage" [ref=e116] [cursor=pointer]:
+          - /url: /product?id=16
+          - img "Dark Coffee Pleated Bikini Bottom" [ref=e118]
+          - generic [ref=e119]:
+            - paragraph [ref=e120]: Dark Coffee Pleated Bikini Bottom
+            - text: $35.00 / RM 149
+            - paragraph [ref=e121]: Pleated design flatters curves, mid-rise comfort, moderate coverage
+        - link "Dark Coffee Halter Bikini Top Dark Coffee Halter Bikini Top $35.00 / RM 149 Halter design, color-block panels, vintage chic" [ref=e122] [cursor=pointer]:
+          - /url: /product?id=17
+          - img "Dark Coffee Halter Bikini Top" [ref=e124]
+          - generic [ref=e125]:
+            - paragraph [ref=e126]: Dark Coffee Halter Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e127]: Halter design, color-block panels, vintage chic
+        - link "Dark Coffee Ruched Bikini Bottom Dark Coffee Ruched Bikini Bottom $35.00 / RM 149 Stretch ruching, sparkly detail, sexy curve-hugging fit" [ref=e128] [cursor=pointer]:
+          - /url: /product?id=18
+          - img "Dark Coffee Ruched Bikini Bottom" [ref=e130]
+          - generic [ref=e131]:
+            - paragraph [ref=e132]: Dark Coffee Ruched Bikini Bottom
+            - text: $35.00 / RM 149
+            - paragraph [ref=e133]: Stretch ruching, sparkly detail, sexy curve-hugging fit
+        - link "Yellow Ribbed Twist Bikini Top Yellow Ribbed Twist Bikini Top $35.00 / RM 149 Bright sunshine yellow, ribbed texture, cross-back detail" [ref=e134] [cursor=pointer]:
+          - /url: /product?id=19
+          - img "Yellow Ribbed Twist Bikini Top" [ref=e136]
+          - generic [ref=e137]:
+            - paragraph [ref=e138]: Yellow Ribbed Twist Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e139]: Bright sunshine yellow, ribbed texture, cross-back detail
+        - link "Yellow Ribbed Bikini Bottom Yellow Ribbed Bikini Bottom $35.00 / RM 149 Matching bottom, mid-rise moderate coverage, ribbed fabric" [ref=e140] [cursor=pointer]:
+          - /url: /product?id=20
+          - img "Yellow Ribbed Bikini Bottom" [ref=e142]
+          - generic [ref=e143]:
+            - paragraph [ref=e144]: Yellow Ribbed Bikini Bottom
+            - text: $35.00 / RM 149
+            - paragraph [ref=e145]: Matching bottom, mid-rise moderate coverage, ribbed fabric
+        - link "Yellow Ribbed Front-Clasp Bikini Top Yellow Ribbed Front-Clasp Bikini Top $35.00 / RM 149 Front-clasp for easy wear, ribbed texture, scoop neckline" [ref=e146] [cursor=pointer]:
+          - /url: /product?id=21
+          - img "Yellow Ribbed Front-Clasp Bikini Top" [ref=e148]
+          - generic [ref=e149]:
+            - paragraph [ref=e150]: Yellow Ribbed Front-Clasp Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e151]: Front-clasp for easy wear, ribbed texture, scoop neckline
+        - link "Black Underwire Bikini Top Black Underwire Bikini Top $35.00 / RM 149 Classic black underwire, push-up lift, essential staple" [ref=e152] [cursor=pointer]:
+          - /url: /product?id=22
+          - img "Black Underwire Bikini Top" [ref=e154]
+          - generic [ref=e155]:
+            - paragraph [ref=e156]: Black Underwire Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e157]: Classic black underwire, push-up lift, essential staple
+        - link "Wine Red Underwire Bikini Top Wine Red Underwire Bikini Top $35.00 / RM 149 Mature wine red, underwire support, elegant charm" [ref=e158] [cursor=pointer]:
+          - /url: /product?id=23
+          - img "Wine Red Underwire Bikini Top" [ref=e160]
+          - generic [ref=e161]:
+            - paragraph [ref=e162]: Wine Red Underwire Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e163]: Mature wine red, underwire support, elegant charm
+        - link "Yellow Full Coverage Bikini Bottom Yellow Full Coverage Bikini Bottom $36.00 / RM 155 Full coverage design, comfortable no-dig fit, mid-rise elastic" [ref=e164] [cursor=pointer]:
+          - /url: /product?id=24
+          - img "Yellow Full Coverage Bikini Bottom" [ref=e166]
+          - generic [ref=e167]:
+            - paragraph [ref=e168]: Yellow Full Coverage Bikini Bottom
+            - text: $36.00 / RM 155
+            - paragraph [ref=e169]: Full coverage design, comfortable no-dig fit, mid-rise elastic
+        - link "Black Full Coverage Bikini Bottom Black Full Coverage Bikini Bottom $36.00 / RM 155 Full coverage classic black, comfortable stretch, essential basic" [ref=e170] [cursor=pointer]:
+          - /url: /product?id=25
+          - img "Black Full Coverage Bikini Bottom" [ref=e172]
+          - generic [ref=e173]:
+            - paragraph [ref=e174]: Black Full Coverage Bikini Bottom
+            - text: $36.00 / RM 155
+            - paragraph [ref=e175]: Full coverage classic black, comfortable stretch, essential basic
+        - link "Navy Full Coverage Bikini Bottom Navy Full Coverage Bikini Bottom $36.00 / RM 155 Navy full coverage, elegant & practical, slimming design" [ref=e176] [cursor=pointer]:
+          - /url: /product?id=26
+          - img "Navy Full Coverage Bikini Bottom" [ref=e178]
+          - generic [ref=e179]:
+            - paragraph [ref=e180]: Navy Full Coverage Bikini Bottom
+            - text: $36.00 / RM 155
+            - paragraph [ref=e181]: Navy full coverage, elegant & practical, slimming design
+        - link "Yellow Bloom Textured Bikini Top Yellow Bloom Textured Bikini Top $35.00 / RM 149 3D floral texture, unique design, vacation eye-catcher" [ref=e182] [cursor=pointer]:
+          - /url: /product?id=27
+          - img "Yellow Bloom Textured Bikini Top" [ref=e184]
+          - generic [ref=e185]:
+            - paragraph [ref=e186]: Yellow Bloom Textured Bikini Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e187]: 3D floral texture, unique design, vacation eye-catcher
+        - link "Yellow Textured Tie Bikini Bottom Yellow Textured Tie Bikini Bottom $35.00 / RM 149 Side-tie adjustable, textured fabric, playful & cute" [ref=e188] [cursor=pointer]:
+          - /url: /product?id=28
+          - img "Yellow Textured Tie Bikini Bottom" [ref=e190]
+          - generic [ref=e191]:
+            - paragraph [ref=e192]: Yellow Textured Tie Bikini Bottom
+            - text: $35.00 / RM 149
+            - paragraph [ref=e193]: Side-tie adjustable, textured fabric, playful & cute
+        - link "Yellow Textured Cutout O-Ring Bikini Top Yellow Textured Cutout O-Ring Bikini Top $37.00 / RM 159 Front cutout O-ring, sexy yet modest, textured fabric" [ref=e194] [cursor=pointer]:
+          - /url: /product?id=29
+          - img "Yellow Textured Cutout O-Ring Bikini Top" [ref=e196]
+          - generic [ref=e197]:
+            - paragraph [ref=e198]: Yellow Textured Cutout O-Ring Bikini Top
+            - text: $37.00 / RM 159
+            - paragraph [ref=e199]: Front cutout O-ring, sexy yet modest, textured fabric
+        - link "Korean Floral Print Bikini Set Korean Floral Print Bikini Set $36.00 / RM 155 Insta-worthy floral print, underwire push-up, 3-piece with cover-up" [ref=e200] [cursor=pointer]:
+          - /url: /product?id=47
+          - img "Korean Floral Print Bikini Set" [ref=e202]
+          - generic [ref=e203]:
+            - paragraph [ref=e204]: Korean Floral Print Bikini Set
+            - text: $36.00 / RM 155
+            - paragraph [ref=e205]: Insta-worthy floral print, underwire push-up, 3-piece with cover-up
+        - link "Morandi Tone Tie-Up Bikini Morandi Tone Tie-Up Bikini $33.00 / RM 139 Low-saturation Morandi tones, adjustable ties, high-end feel" [ref=e206] [cursor=pointer]:
+          - /url: /product?id=48
+          - img "Morandi Tone Tie-Up Bikini" [ref=e208]
+          - generic [ref=e209]:
+            - paragraph [ref=e210]: Morandi Tone Tie-Up Bikini
+            - text: $33.00 / RM 139
+            - paragraph [ref=e211]: Low-saturation Morandi tones, adjustable ties, high-end feel
+        - link "French Vintage Gingham Bikini French Vintage Gingham Bikini $32.00 / RM 135 Classic gingham, French vintage style, youthful charm" [ref=e212] [cursor=pointer]:
+          - /url: /product?id=49
+          - img "French Vintage Gingham Bikini" [ref=e214]
+          - generic [ref=e215]:
+            - paragraph [ref=e216]: French Vintage Gingham Bikini
+            - text: $32.00 / RM 135
+            - paragraph [ref=e217]: Classic gingham, French vintage style, youthful charm
+        - link "Neon Summer Bikini Set Neon Summer Bikini Set $30.00 / RM 125 Neon bright, the brightest on the beach, includes hairband" [ref=e218] [cursor=pointer]:
+          - /url: /product?id=50
+          - img "Neon Summer Bikini Set" [ref=e220]
+          - generic [ref=e221]:
+            - paragraph [ref=e222]: Neon Summer Bikini Set
+            - text: $30.00 / RM 125
+            - paragraph [ref=e223]: Neon bright, the brightest on the beach, includes hairband
+    - generic [ref=e224]:
+      - img "BEACH COVER-UP Complete Your Look" [ref=e225]
+      - generic:
+        - heading "BEACH COVER-UP Complete Your Look" [level=2]
+    - generic [ref=e227]:
+      - heading "One-Piece" [level=3] [ref=e228]
+      - generic [ref=e229]:
+        - link "Black Classic One-Piece Swimsuit Black Classic One-Piece Swimsuit $45.00 / RM 195 Timeless classic black one-piece, waist-cinching, flatters all body types" [ref=e230] [cursor=pointer]:
+          - /url: /product?id=30
+          - img "Black Classic One-Piece Swimsuit" [ref=e232]
+          - generic [ref=e233]:
+            - paragraph [ref=e234]: Black Classic One-Piece Swimsuit
+            - text: $45.00 / RM 195
+            - paragraph [ref=e235]: Timeless classic black one-piece, waist-cinching, flatters all body types
+        - link "V-Neck Cutout One-Piece Swimsuit V-Neck Cutout One-Piece Swimsuit $48.00 / RM 209 Deep V-neck, waist cutout, sexy & slimming" [ref=e236] [cursor=pointer]:
+          - /url: /product?id=31
+          - img "V-Neck Cutout One-Piece Swimsuit" [ref=e238]
+          - generic [ref=e239]:
+            - paragraph [ref=e240]: V-Neck Cutout One-Piece Swimsuit
+            - text: $48.00 / RM 209
+            - paragraph [ref=e241]: Deep V-neck, waist cutout, sexy & slimming
+        - link "Vintage Polka Dot One-Piece Swimsuit Vintage Polka Dot One-Piece Swimsuit $42.00 / RM 179 Classic polka dot pattern, square neckline, vintage elegance" [ref=e242] [cursor=pointer]:
+          - /url: /product?id=32
+          - img "Vintage Polka Dot One-Piece Swimsuit" [ref=e244]
+          - generic [ref=e245]:
+            - paragraph [ref=e246]: Vintage Polka Dot One-Piece Swimsuit
+            - text: $42.00 / RM 179
+            - paragraph [ref=e247]: Classic polka dot pattern, square neckline, vintage elegance
+        - link "Striped Athletic One-Piece Swimsuit Striped Athletic One-Piece Swimsuit $40.00 / RM 169 Colorful stripes, athletic style, built-in padded support" [ref=e248] [cursor=pointer]:
+          - /url: /product?id=33
+          - img "Striped Athletic One-Piece Swimsuit" [ref=e250]
+          - generic [ref=e251]:
+            - paragraph [ref=e252]: Striped Athletic One-Piece Swimsuit
+            - text: $40.00 / RM 169
+            - paragraph [ref=e253]: Colorful stripes, athletic style, built-in padded support
+        - link "Ruffle Trim One-Piece Swimsuit Ruffle Trim One-Piece Swimsuit $38.00 / RM 165 Sweet ruffle trim, full of girly charm, comfortable fabric" [ref=e254] [cursor=pointer]:
+          - /url: /product?id=51
+          - img "Ruffle Trim One-Piece Swimsuit" [ref=e256]
+          - generic [ref=e257]:
+            - paragraph [ref=e258]: Ruffle Trim One-Piece Swimsuit
+            - text: $38.00 / RM 165
+            - paragraph [ref=e259]: Sweet ruffle trim, full of girly charm, comfortable fabric
+        - link "Open-Back Lace-Up One-Piece Open-Back Lace-Up One-Piece $42.00 / RM 179 Sexy open-back with lace-up, adjustable, slimming fit" [ref=e260] [cursor=pointer]:
+          - /url: /product?id=52
+          - img "Open-Back Lace-Up One-Piece" [ref=e262]
+          - generic [ref=e263]:
+            - paragraph [ref=e264]: Open-Back Lace-Up One-Piece
+            - text: $42.00 / RM 179
+            - paragraph [ref=e265]: Sexy open-back with lace-up, adjustable, slimming fit
+    - generic [ref=e266]:
+      - img "SUMMER SALE Up to 40% Off" [ref=e267]
+      - generic:
+        - heading "SUMMER SALE Up to 40% Off" [level=2]
+    - generic [ref=e269]:
+      - heading "Active Swimwear" [level=3] [ref=e270]
+      - generic [ref=e271]:
+        - link "Black Active Swim Top Black Active Swim Top $38.00 / RM 165 Athletic support, built-in padding, quick-dry fabric, surf-ready" [ref=e272] [cursor=pointer]:
+          - /url: /product?id=34
+          - img "Black Active Swim Top" [ref=e274]
+          - generic [ref=e275]:
+            - paragraph [ref=e276]: Black Active Swim Top
+            - text: $38.00 / RM 165
+            - paragraph [ref=e277]: Athletic support, built-in padding, quick-dry fabric, surf-ready
+        - link "High-Waisted Active Swim Shorts High-Waisted Active Swim Shorts $32.00 / RM 139 High-waist for core support, flatlock seams reduce chafing" [ref=e278] [cursor=pointer]:
+          - /url: /product?id=35
+          - img "High-Waisted Active Swim Shorts" [ref=e280]
+          - generic [ref=e281]:
+            - paragraph [ref=e282]: High-Waisted Active Swim Shorts
+            - text: $32.00 / RM 139
+            - paragraph [ref=e283]: High-waist for core support, flatlock seams reduce chafing
+        - link "UV Protective Surf Long Sleeve Top UV Protective Surf Long Sleeve Top $35.00 / RM 149 UPF50+ protection, long sleeve zip design, perfect for surfing & snorkeling" [ref=e284] [cursor=pointer]:
+          - /url: /product?id=36
+          - img "UV Protective Surf Long Sleeve Top" [ref=e286]
+          - generic [ref=e287]:
+            - paragraph [ref=e288]: UV Protective Surf Long Sleeve Top
+            - text: $35.00 / RM 149
+            - paragraph [ref=e289]: UPF50+ protection, long sleeve zip design, perfect for surfing & snorkeling
+        - link "Quick-Dry Active Tank Top Quick-Dry Active Tank Top $28.00 / RM 119 Lightweight & breathable, moisture-wicking, suitable for all water sports" [ref=e290] [cursor=pointer]:
+          - /url: /product?id=37
+          - img "Quick-Dry Active Tank Top" [ref=e292]
+          - generic [ref=e293]:
+            - paragraph [ref=e294]: Quick-Dry Active Tank Top
+            - text: $28.00 / RM 119
+            - paragraph [ref=e295]: Lightweight & breathable, moisture-wicking, suitable for all water sports
+    - generic [ref=e297]:
+      - heading "Beach Dress / Cover-up" [level=3] [ref=e298]
+      - generic [ref=e299]:
+        - link "Soft Yellow Beach Sarong Soft Yellow Beach Sarong $43.00 / RM 185 Soft rayon fabric, multiple ways to wear, beach photo essential" [ref=e300] [cursor=pointer]:
+          - /url: /product?id=38
+          - img "Soft Yellow Beach Sarong" [ref=e302]
+          - generic [ref=e303]:
+            - paragraph [ref=e304]: Soft Yellow Beach Sarong
+            - text: $43.00 / RM 185
+            - paragraph [ref=e305]: Soft rayon fabric, multiple ways to wear, beach photo essential
+        - link "Black Wrap Cover-Up Midi Skirt Black Wrap Cover-Up Midi Skirt $43.00 / RM 185 Wrap design adjustable, breathable & lightweight, beach pairing" [ref=e306] [cursor=pointer]:
+          - /url: /product?id=39
+          - img "Black Wrap Cover-Up Midi Skirt" [ref=e308]
+          - generic [ref=e309]:
+            - paragraph [ref=e310]: Black Wrap Cover-Up Midi Skirt
+            - text: $43.00 / RM 185
+            - paragraph [ref=e311]: Wrap design adjustable, breathable & lightweight, beach pairing
+        - link "Off-White Wrap Cover-Up Midi Skirt Off-White Wrap Cover-Up Midi Skirt $43.00 / RM 185 Pure off-white, elegant wrap, versatile vacation piece" [ref=e312] [cursor=pointer]:
+          - /url: /product?id=40
+          - img "Off-White Wrap Cover-Up Midi Skirt" [ref=e314]
+          - generic [ref=e315]:
+            - paragraph [ref=e316]: Off-White Wrap Cover-Up Midi Skirt
+            - text: $43.00 / RM 185
+            - paragraph [ref=e317]: Pure off-white, elegant wrap, versatile vacation piece
+        - link "Bohemian Beach Dress Bohemian Beach Dress $38.00 / RM 165 Bohemian print, V-neck loose fit, full vacation vibes" [ref=e318] [cursor=pointer]:
+          - /url: /product?id=41
+          - img "Bohemian Beach Dress" [ref=e320]
+          - generic [ref=e321]:
+            - paragraph [ref=e322]: Bohemian Beach Dress
+            - text: $38.00 / RM 165
+            - paragraph [ref=e323]: Bohemian print, V-neck loose fit, full vacation vibes
+        - link "Crochet Beach Cover-Up Crochet Beach Cover-Up $36.00 / RM 155 Hand-crochet style, semi-sheer, summer essential" [ref=e324] [cursor=pointer]:
+          - /url: /product?id=42
+          - img "Crochet Beach Cover-Up" [ref=e326]
+          - generic [ref=e327]:
+            - paragraph [ref=e328]: Crochet Beach Cover-Up
+            - text: $36.00 / RM 155
+            - paragraph [ref=e329]: Hand-crochet style, semi-sheer, summer essential
+        - link "Lace Crochet Beach Kimono Lace Crochet Beach Kimono $35.00 / RM 149 Delicate lace crochet, long kimono, sun protection with style" [ref=e330] [cursor=pointer]:
+          - /url: /product?id=53
+          - img "Lace Crochet Beach Kimono" [ref=e332]
+          - generic [ref=e333]:
+            - paragraph [ref=e334]: Lace Crochet Beach Kimono
+            - text: $35.00 / RM 149
+            - paragraph [ref=e335]: Delicate lace crochet, long kimono, sun protection with style
+        - link "Silky Printed Beach Palazzo Pants Silky Printed Beach Palazzo Pants $32.00 / RM 135 Drapey silky feel, flowy wide-leg, beach vacation essential" [ref=e336] [cursor=pointer]:
+          - /url: /product?id=54
+          - img "Silky Printed Beach Palazzo Pants" [ref=e338]
+          - generic [ref=e339]:
+            - paragraph [ref=e340]: Silky Printed Beach Palazzo Pants
+            - text: $32.00 / RM 135
+            - paragraph [ref=e341]: Drapey silky feel, flowy wide-leg, beach vacation essential
+    - generic [ref=e343]:
+      - heading "Men's Swim Trunks" [level=3] [ref=e344]
+      - generic [ref=e345]:
+        - link "Classic Black Men's Swim Trunks Classic Black Men's Swim Trunks $29.00 / RM 125 Quick-dry fabric, built-in mesh lining, elastic waistband with drawstring" [ref=e346] [cursor=pointer]:
+          - /url: /product?id=43
+          - img "Classic Black Men's Swim Trunks" [ref=e348]
+          - generic [ref=e349]:
+            - paragraph [ref=e350]: Classic Black Men's Swim Trunks
+            - text: $29.00 / RM 125
+            - paragraph [ref=e351]: Quick-dry fabric, built-in mesh lining, elastic waistband with drawstring
+        - link "Navy Sports Men's Swim Trunks Navy Sports Men's Swim Trunks $32.00 / RM 139 Athletic fit, side stripe, pocket design" [ref=e352] [cursor=pointer]:
+          - /url: /product?id=44
+          - img "Navy Sports Men's Swim Trunks" [ref=e354]
+          - generic [ref=e355]:
+            - paragraph [ref=e356]: Navy Sports Men's Swim Trunks
+            - text: $32.00 / RM 139
+            - paragraph [ref=e357]: Athletic fit, side stripe, pocket design
+        - link "Tropical Print Men's Swim Trunks Tropical Print Men's Swim Trunks $30.00 / RM 129 Vibrant tropical plant print, vacation style, mid-length" [ref=e358] [cursor=pointer]:
+          - /url: /product?id=45
+          - img "Tropical Print Men's Swim Trunks" [ref=e360]
+          - generic [ref=e361]:
+            - paragraph [ref=e362]: Tropical Print Men's Swim Trunks
+            - text: $30.00 / RM 129
+            - paragraph [ref=e363]: Vibrant tropical plant print, vacation style, mid-length
+        - link "Grey Minimalist Men's Swim Trunks Grey Minimalist Men's Swim Trunks $28.00 / RM 119 Simple solid color, hidden zip pocket, everyday swim staple" [ref=e364] [cursor=pointer]:
+          - /url: /product?id=46
+          - img "Grey Minimalist Men's Swim Trunks" [ref=e366]
+          - generic [ref=e367]:
+            - paragraph [ref=e368]: Grey Minimalist Men's Swim Trunks
+            - text: $28.00 / RM 119
+            - paragraph [ref=e369]: Simple solid color, hidden zip pocket, everyday swim staple
+        - link "Quick-Dry Beach Shorts for Men Quick-Dry Beach Shorts for Men $26.00 / RM 109 Lightweight quick-dry, multi-pocket, swim & casual" [ref=e370] [cursor=pointer]:
+          - /url: /product?id=55
+          - img "Quick-Dry Beach Shorts for Men" [ref=e372]
+          - generic [ref=e373]:
+            - paragraph [ref=e374]: Quick-Dry Beach Shorts for Men
+            - text: $26.00 / RM 109
+            - paragraph [ref=e375]: Lightweight quick-dry, multi-pocket, swim & casual
+        - link "Mens Surfing Board Shorts Mens Surfing Board Shorts $34.00 / RM 145 Pro surf fit, anti-chafe, excellent stretch" [ref=e376] [cursor=pointer]:
+          - /url: /product?id=56
+          - img "Mens Surfing Board Shorts" [ref=e378]
+          - generic [ref=e379]:
+            - paragraph [ref=e380]: Mens Surfing Board Shorts
+            - text: $34.00 / RM 145
+            - paragraph [ref=e381]: Pro surf fit, anti-chafe, excellent stretch
+  - generic [ref=e385]:
+    - heading "About AM" [level=2] [ref=e386]
+    - paragraph [ref=e387]: AM is a brand dedicated to high-quality swimwear. We combine fashionable design with comfortable fabrics to create the perfect swimwear experience for every customer.
+  - generic [ref=e389]:
+    - heading "Contact Us" [level=2] [ref=e391]
+    - generic [ref=e392]:
+      - generic [ref=e393]:
+        - generic [ref=e394]: ✉
+        - generic [ref=e395]:
+          - strong [ref=e396]: Email
+          - link "hello@amswim.com" [ref=e397] [cursor=pointer]:
+            - /url: mailto:hello@amswim.com
+      - generic [ref=e398]:
+        - generic [ref=e399]: ✆
+        - generic [ref=e400]:
+          - strong [ref=e401]: Phone
+          - text: +86 400-888-8888
+      - generic [ref=e402]:
+        - generic [ref=e403]: 💬
+        - generic [ref=e404]:
+          - strong [ref=e405]: WeChat
+          - text: AM_Swimwear
+      - generic [ref=e406]:
+        - generic [ref=e407]: 📷
+        - generic [ref=e408]:
+          - strong [ref=e409]: Instagram
+          - link "https://instagram.com/amswimwear" [ref=e410] [cursor=pointer]:
+            - /url: https://instagram.com/amswimwear
+      - generic [ref=e411]:
+        - generic [ref=e412]: 🎵
+        - generic [ref=e413]:
+          - strong [ref=e414]: TikTok
+          - link "https://tiktok.com/@amswimwear" [ref=e415] [cursor=pointer]:
+            - /url: https://tiktok.com/@amswimwear
+      - generic [ref=e416]:
+        - generic [ref=e417]: ⌂
+        - generic [ref=e418]:
+          - strong [ref=e419]: Address
+          - text: Guangzhou, Guangdong, China
+  - contentinfo [ref=e420]:
+    - generic [ref=e421]:
+      - generic [ref=e422]:
+        - generic [ref=e423]:
+          - heading "AM" [level=3] [ref=e424]
+          - paragraph [ref=e425]: Redefining Swimwear Aesthetics
+        - generic [ref=e426]:
+          - heading "Shop All" [level=4] [ref=e427]
+          - link "Home" [ref=e428] [cursor=pointer]:
+            - /url: /
+        - generic [ref=e429]:
+          - heading "Follow Us" [level=4] [ref=e430]
+          - link "Instagram" [ref=e431] [cursor=pointer]:
+            - /url: https://instagram.com/amswimwear
+          - link "TikTok" [ref=e432] [cursor=pointer]:
+            - /url: https://tiktok.com/@amswimwear
+      - paragraph [ref=e434]: © 2026 AM Swimwear. All Rights Reserved.
