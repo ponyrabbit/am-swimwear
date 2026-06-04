@@ -1,6 +1,0 @@
-- generic [ref=e3]:
-  - heading "AM 后台管理" [level=1] [ref=e4]
-  - paragraph [ref=e5]: 请输入管理密码
-  - generic [ref=e6]:
-    - textbox "管理密码" [active] [ref=e7]
-    - button "登 录" [ref=e8] [cursor=pointer]
